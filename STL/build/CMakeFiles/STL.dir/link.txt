@@ -1,0 +1,1 @@
+/usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/STL.dir/src/vector_vs_subvector.cpp.o CMakeFiles/STL.dir/src/subvector.cpp.o CMakeFiles/STL.dir/src/help.cpp.o CMakeFiles/STL.dir/src/compare_insert.cpp.o -o STL

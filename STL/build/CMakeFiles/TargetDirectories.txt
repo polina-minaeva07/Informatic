@@ -1,0 +1,9 @@
+/Users/polinaminaeva/Documents/Лабораторные по инфе/STL/build/CMakeFiles/vector_vs_subvector.dir
+/Users/polinaminaeva/Documents/Лабораторные по инфе/STL/build/CMakeFiles/compare_insert.dir
+/Users/polinaminaeva/Documents/Лабораторные по инфе/STL/build/CMakeFiles/compare_erase.dir
+/Users/polinaminaeva/Documents/Лабораторные по инфе/STL/build/CMakeFiles/list_push_front.dir
+/Users/polinaminaeva/Documents/Лабораторные по инфе/STL/build/CMakeFiles/list_pop_front.dir
+/Users/polinaminaeva/Documents/Лабораторные по инфе/STL/build/CMakeFiles/set_map.dir
+/Users/polinaminaeva/Documents/Лабораторные по инфе/STL/build/CMakeFiles/all_compare.dir
+/Users/polinaminaeva/Documents/Лабораторные по инфе/STL/build/CMakeFiles/edit_cache.dir
+/Users/polinaminaeva/Documents/Лабораторные по инфе/STL/build/CMakeFiles/rebuild_cache.dir

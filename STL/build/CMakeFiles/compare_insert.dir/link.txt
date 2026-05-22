@@ -1,0 +1,1 @@
+/usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/compare_insert.dir/src/compare_insert.cpp.o CMakeFiles/compare_insert.dir/src/subvector.cpp.o CMakeFiles/compare_insert.dir/src/subforwardlist.cpp.o CMakeFiles/compare_insert.dir/src/subset.cpp.o CMakeFiles/compare_insert.dir/src/help.cpp.o -o compare_insert
